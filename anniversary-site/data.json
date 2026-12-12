@@ -1,0 +1,185 @@
+﻿{
+  "couple": {
+    "names": ["Pooja", "Devanand"],
+    "nicknames": ["Puchku", "Deva"],
+    "surname": "Vishwakarma",
+    "anniversary": "2023-12-13",
+    "yearsTogether": 1
+  },
+  "hero": {
+    "photo": "assets/photos/01-wedding.jpg",
+    "tagline": "Ek Saal, Ek Zindagi, Ek Pyaar",
+    "subtitle": "13 December 2023 — Aaj Tak",
+    "handwrittenNote": "Meri diary ka pehla page... tumse milne se pehle zindagi adhoori thi. Tum aaye to poori ho gayi. ❤️"
+  },
+  "secretMessages": {
+    "puzzleComplete": "Puchku, ek saal pehle jab maine tumhaara haath thama tha, pata nahi tha ki ye haath zindagi bhar saath rahega. Aaj bhi jab tumhaari ungliyan meri ungliyon se ulajhti hain, lagta hai jaise pehli baar ho. Tum meri shaanti ho, meri ullahas ho, meri poori duniya ho. Happy Anniversary, mera pyaar. — Deva",
+    "scratch1": "Shaadi ke din, jab tum mandap mein aayi thi, meri dhadkan ruk gayi thi. Itni khoobsurat lag rahi thi ki shabd kam pad gaye. Maine mann hi mann kaha — 'Yeh ladki meri hai, forever.' Us din se aaj tak, har din tumse pyaar badhta jaata hai. — Deva",
+    "scratch2": "Pehli baar jab tumne mera haath pakda tha (wo chhoti si coffee date pe), maine mehsoos kiya — yehi wo haath hai jise main zindagi bhar thama rehna chahta hoon. Us din se aaj tak, tumhaara haath chhodne ka mann hi nahi hua. — Deva",
+    "scratch3": "Aaj bhi jab tum subah uthti ho, baal bikhre hue, aankhein neend se bhaari, aur mujhe 'Good morning' bolti ho — mera din ban jata hai. Tumhari wo muskurahat, wo aankhon mein pyaar... main uske liye kuch bhi kar sakta hoon. Hamesha tumhaara. — Deva"
+  },
+  "timeline": [
+    {
+      "year": "2023",
+      "date": "13 December",
+      "title": "Shaadi ka Din — Hum Ek Hue",
+      "story": "Mandap ke neeche, agni ke phere, saat vachan. Jab tumne mera haath pakda, laga jaise puri kayanat ruk gayi ho. Mummy-Papa ke aashirwad, dosto ki khushiyan, sab kuch perfect tha. Lekin sabse khoobsurat tha tumhara wo sharmaana, wo aankhen jhukana. Us pal maine decide kiya — har din tumhe itna hi pyaar karunga.",
+      "photo": "assets/photos/01-wedding.jpg",
+      "icon": "💍",
+      "marginNote": "Mere jeevan ka sabse khoobsurat din ✨",
+      "doodle": "💒"
+    },
+    {
+      "year": "2024",
+      "date": "January",
+      "title": "Pehla Naya Saal — Naye Sapne",
+      "story": "Naye saal ki pehli subah, tum mere paas thi. Chai ke cup, garam paranthe, aur hum dono ke sapne. Tumne kaha — 'Deva, ek ghar kharidna hai, chhota sa, par hamara.' Maine haan kaha. Wo din aaj bhi yaad hai — tumhaari aankhon mein wo sapne dekh ke mera dil bhar aaya tha.",
+      "photo": "assets/photos/02-couple.jpg",
+      "icon": "🎆",
+      "marginNote": "Sapne dekhe the saath mein ☕",
+      "doodle": "🏠"
+    },
+    {
+      "year": "2024",
+      "date": "March",
+      "title": "Holi ke Rang — Pyaar ke Rang",
+      "story": "Rangon ka tyohar, lekin tumne mujhe sirf gulaal nahi, pyaar ke rang se rang diya. Jab tumne mere gaal pe gulaal lagaya, maine tumhe kheench liya apni baahon mein. Duniya rang khel rahi thi, hum pyaar khel rahe the. Us din ka wo laal gulaal aaj bhi mere gaal pe mehsoos hota hai.",
+      "photo": "assets/photos/03-romantic.png",
+      "icon": "🌈",
+      "marginNote": "Tumne mujhe rang diya apne pyaar se 🎨",
+      "doodle": "🎨"
+    },
+    {
+      "year": "2024",
+      "date": "June",
+      "title": "Barish ki Boondein — Chai aur Tum",
+      "story": "Monsoon ki pehli baarish. Khidki ke paas baith ke, chai ke do cup, tumhara mera kaandha pe sir. Baarish ki awaaz, tumhaari saansein, meri dhadkan — sab ek rhythm mein. Kuch bola nahi gaya, bas mehsoos kiya. Wo lamha words se bada tha.",
+      "photo": "assets/photos/04-together.png",
+      "icon": "☔",
+      "marginNote": "Silence bhi baatein karti hai 🌧️",
+      "doodle": "☕"
+    },
+    {
+      "year": "2024",
+      "date": "August",
+      "title": "Raksha Bandhan — Parivaar Bada Hua",
+      "story": "Tumne bhai ko rakhi bandhi, maine tumhaara haath pakda. Us din pata chala — rishton ka matlab sirf khoon nahi, pyaar bhi hota hai. Tumne mera parivaar apna liya, maine tumhaara. Ab hum sirf do nahi, ek poora parivaar hain.",
+      "photo": "assets/photos/05-special.png",
+      "icon": "🎗️",
+      "marginNote": "Rishta khoon ka nahi, pyaar ka hota hai 🧵",
+      "doodle": "👨‍👩‍👧‍👦"
+    },
+    {
+      "year": "2024",
+      "date": "October",
+      "title": "Diwali ki Roshni — Tum Meri Roshni Ho",
+      "story": "Diwali ke diye jala rahe the, lekin mere ghar ki roshni tum thi. Lakshmi puja ke baad, tumne mera haath pakad ke kaha — 'Deva, hum hamesha aise hi rahenge na?' Maine kaha — 'Haan, hamesha.' Wo promise aaj bhi nibha raha hoon.",
+      "photo": "assets/photos/06-moment.png",
+      "icon": "🪔",
+      "marginNote": "Tum hi meri Lakshmi, tum hi meri Diwali ✨",
+      "doodle": "🪔"
+    },
+    {
+      "year": "2024",
+      "date": "December",
+      "title": "Pehli Anniversary — Ek Saal, Ek Zindagi",
+      "story": "365 din. 8760 ghante. 525600 minute. Har pal tumhaare saath. Kuch din acche, kuch mushkil — par har din tum thi. Aaj ek saal poora hua. Kal se naya saal, nayi kahani. Lekin ek cheez nahi badlegi — mera pyaar. Tum meri thi, ho, aur hamesha rahogi.",
+      "photo": "assets/photos/14-recent.webp",
+      "icon": "🎂",
+      "marginNote": "Abhi toh bahot saal baaki hain 💕",
+      "doodle": "🎂"
+    }
+  ],
+  "polaroids": [
+    { "photo": "assets/photos/01-wedding.jpg", "caption": "Shaadi ka din — maine tumhe pehli baar 'Meri' kaha tha", "date": "13.12.2023", "rotation": -2 },
+    { "photo": "assets/photos/02-couple.jpg", "caption": "Honeymoon pe — tumhari wo muskurahat", "date": "Jan 2024", "rotation": 3 },
+    { "photo": "assets/photos/03-romantic.png", "caption": "Random Sunday — tumne meri photo kheench li thi", "date": "Feb 2024", "rotation": -1 },
+    { "photo": "assets/photos/04-together.png", "caption": "Barish wala din — chai, tum, main", "date": "June 2024", "rotation": 2 },
+    { "photo": "assets/photos/05-special.png", "caption": "Rakhi ke din — tumhari aankhon mein khushi", "date": "Aug 2024", "rotation": -3 },
+    { "photo": "assets/photos/06-moment.png", "caption": "Diwali puja — tumne mera haath pakda tha", "date": "Oct 2024", "rotation": 1 },
+    { "photo": "assets/photos/07-memory.jpg", "caption": "Tumhari pasandida photo — 'Ye rakh lo'", "date": "Nov 2024", "rotation": -2 },
+    { "photo": "assets/photos/08-memory2.jpg", "caption": "Candid moment — tum has rahi thi, main dekh raha tha", "date": "Nov 2024", "rotation": 2 },
+    { "photo": "assets/photos/09-memory3.jpg", "caption": "Shopping wala din — tumne mujhe shirt select karwai", "date": "Sep 2024", "rotation": -1 },
+    { "photo": "assets/photos/10-memory4.jpg", "caption": "Long drive — tumhaara gaana, meri drive", "date": "Jul 2024", "rotation": 3 },
+    { "photo": "assets/photos/11-fun.jpg", "caption": "Dosto ke saath — tum meri taraf dekhti hui", "date": "May 2024", "rotation": -2 },
+    { "photo": "assets/photos/12-fun2.jpg", "caption": "Movie night — tum mere kaandhe pe so gayi thi", "date": "Apr 2024", "rotation": 1 },
+    { "photo": "assets/photos/13-candid.jpg", "caption": "Subah uthte hi — bikhre baal, pyaari si tum", "date": "Dec 2024", "rotation": -3 },
+    { "photo": "assets/photos/14-recent.webp", "caption": "Aaj — ek saal baad, zyada pyaar", "date": "13.12.2024", "rotation": 2 },
+    { "photo": "assets/photos/15-chat.jpg", "caption": "Wo chat — 'I miss you' bheja tha tumne", "date": "Mar 2024", "rotation": -1 },
+    { "photo": "assets/photos/16-chat2.jpg", "caption": "Video call — 3 ghante baat chali thi", "date": "Feb 2024", "rotation": 2 },
+    { "photo": "assets/photos/17-chat3.jpg", "caption": "Voice note — tumhaari awaaz meri dawa hai", "date": "Sep 2024", "rotation": -2 },
+    { "photo": "assets/photos/18-chat4.jpg", "caption": "Last message — 'Love you, ghar aa jao'", "date": "Dec 2024", "rotation": 1 }
+  ],
+  "constellation": [
+    { "id": 1, "x": 15, "y": 20, "date": "13.12.2023", "memory": "Shaadi", "title": "Hum Ek Hue", "icon": "💍" },
+    { "id": 2, "x": 35, "y": 12, "date": "Jan 2024", "memory": "Naya Saal", "title": "Pehle Sapne", "icon": "🎆" },
+    { "id": 3, "x": 55, "y": 25, "date": "Mar 2024", "memory": "Holi", "title": "Rang Tumhare", "icon": "🌈" },
+    { "id": 4, "x": 70, "y": 18, "date": "Jun 2024", "memory": "Monsoon", "title": "Barish & Chai", "icon": "☔" },
+    { "id": 5, "x": 82, "y": 35, "date": "Aug 2024", "memory": "Rakhi", "title": "Parivaar", "icon": "🎗️" },
+    { "id": 6, "x": 65, "y": 50, "date": "Oct 2024", "memory": "Diwali", "title": "Roshni Tum", "icon": "🪔" },
+    { "id": 7, "x": 45, "y": 60, "date": "Dec 2024", "memory": "Anniversary", "title": "Ek Saal", "icon": "🎂" },
+    { "id": 8, "x": 25, "y": 45, "date": "Every Day", "memory": "Us", "title": "Pyaar", "icon": "❤️" }
+  ],
+  "giftBoxes": [
+    {
+      "id": 1,
+      "title": "Pehla Tohfa — Shaadi",
+      "icon": "💍",
+      "memory": "Wedding Day",
+      "content": "Jab tum mandap mein aayi, meri duniya badal gayi. Saat phere, saat vachan, ek zindagi. Ye box us din ki khushbu rakhta hai — genda phool, haldi, mehndi, aur tumhari wo muskurahat.",
+      "photo": "assets/photos/01-wedding.jpg"
+    },
+    {
+      "id": 2,
+      "title": "Doosra Tohfa — Pehla Ghar",
+      "icon": "🏠",
+      "memory": "Our First Home",
+      "content": "Chhota sa flat, lekin hamara. Tumne kitchen mein pehli roti banayi, maine pehla bulb lagaya. Raat ko balcony pe baith ke taare ginte the. Ye box us ghar ki mehak rakhta hai — tumhaari khushbu, chai, aur sapne.",
+      "photo": "assets/photos/02-couple.jpg"
+    },
+    {
+      "id": 3,
+      "title": "Teesra Tohfa — Forever",
+      "icon": "💕",
+      "memory": "Our Promise",
+      "content": "Ye box abhi khali hai. Kyunki humara future abhi likha ja raha hai. Har din naya page. Har pal naya memory. Main waada karta hoon — is box ko bhar dunga pyaar se, hasi se, sapno se. Tumhaare saath. Hamesha.",
+      "photo": "assets/photos/14-recent.webp"
+    }
+  ],
+  "music": {
+    "title": "Tum Hi Ho",
+    "artist": "Arijit Singh",
+    "file": "assets/music/song.mp3",
+    "bpm": 72,
+    "suggestions": [
+      "Tum Hi Ho - Aashiqui 2",
+      "Raabta - Agent Vinod",
+      "Pehla Nasha - Jo Jeeta Wohi Sikandar",
+      "Mast Magan - 2 States",
+      "Tera Ban Jaunga - Kabir Singh",
+      "Janam Janam - Dilwale",
+      "Bolna - Kapoor & Sons",
+      "Ik Vaari Aa - Raabta"
+    ]
+  },
+  "wishes": [
+    {
+      "name": "Mummy-Papa",
+      "message": "Beta Pooja aur Devanand, bhagwan aapko hamesha khush rakhe. Aapka pyaar hamesha badhta rahe. Anniversary mubarak! 🙏❤️",
+      "date": "2024-12-13"
+    },
+    {
+      "name": "Didi (You)",
+      "message": "Meri pyari didi aur jiju, ek saal kitni jaldi beet gaya! Aap dono ki jodi hamesha salamat rahe. Bohot bohot mubarak ho pehli anniversary! 💕🎉",
+      "date": "2024-12-13"
+    }
+  ],
+  "insideJokes": [
+    "Chai thief — tum meri chai peeti ho",
+    "Snoring champion — main nahi, tum!",
+    "Maple syrup incident — pancakes pe itna syrup?",
+    "GPS navigator — tumhaari 'left-right' confusion",
+    "Midnight maggi — 2 baje bhook lagti hai",
+    "Photo hoarder — 50 photos, 1 achhi"
+  ]
+}

@@ -1,0 +1,324 @@
+﻿<!DOCTYPE html>
+<html lang="hi-IN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Pooja & Devanand Vishwakarma - 1st Anniversary - A Handwritten Diary">
+  <title>Puchku & Deva | Ek Saal, Ek Zindagi</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Nothing+You+Could+Do&family=Indie+Flower&family=Kalnia+Glaze:wght@400;700&family=DM+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="paper-bg" aria-hidden="true">
+    <div class="paper-texture"></div>
+    <div class="paper-folds"></div>
+    <div class="coffee-stains"></div>
+  </div>
+
+  <!-- Custom Cursor -->
+  <div class="cursor-pen" id="cursorPen" aria-hidden="true">
+    <svg class="pen-nib" viewBox="0 0 24 24" width="32" height="32"><path fill="currentColor" d="M12 2L2 22h20L12 2z"/></svg>
+    <div class="ink-trail" id="inkTrail"></div>
+  </div>
+  <div class="click-burst" id="clickBurst" aria-hidden="true"></div>
+
+  <!-- Floating Ink Splashes -->
+  <div class="ink-splashes" id="inkSplashes" aria-hidden="true"></div>
+
+  <!-- Music Player -->
+  <div class="music-player" id="musicPlayer" role="region" aria-label="Music player">
+    <button class="music-toggle" id="musicToggle" aria-label="Play music" aria-pressed="false">
+      <svg class="icon-play" viewBox="0 0 24 24" width="24" height="24"><path fill="currentColor" d="M8 5v14l11-7z"/></svg>
+      <svg class="icon-pause" viewBox="0 0 24 24" width="24" height="24"><path fill="currentColor" d="M6 19h4V5H6v14zm8-14v14h4V5h-4z"/></svg>
+    </button>
+    <div class="music-info">
+      <span class="music-title" id="musicTitle">Tum Hi Ho</span>
+      <span class="music-artist" id="musicArtist">Arijit Singh</span>
+    </div>
+    <div class="music-progress" id="musicProgress" role="slider" aria-label="Playback progress" tabindex="0">
+      <div class="progress-bar" id="progressBar"></div>
+      <div class="heartbeat-visualizer" id="heartbeatVisualizer" aria-hidden="true">
+        <canvas id="heartbeatCanvas"></canvas>
+      </div>
+    </div>
+    <audio id="audioPlayer" preload="metadata" crossorigin="anonymous"></audio>
+  </div>
+
+  <!-- Page 1: Cover -->
+  <section class="page cover-page" id="coverPage" data-page="1">
+    <div class="page-shadow"></div>
+    <div class="cover-content">
+      <div class="cover-decoration top-left" aria-hidden="true">✒️</div>
+      <div class="cover-decoration top-right" aria-hidden="true">💕</div>
+      <div class="cover-decoration bottom-left" aria-hidden="true">📖</div>
+      <div class="cover-decoration bottom-right" aria-hidden="true">❤️</div>
+      
+      <div class="wedding-photo-frame" id="weddingPhotoFrame">
+        <img id="coverPhoto" src="" alt="Wedding photo" loading="eager">
+        <div class="photo-corners">
+          <span class="corner tl"></span>
+          <span class="corner tr"></span>
+          <span class="corner bl"></span>
+          <span class="corner br"></span>
+        </div>
+        <div class="photo-tape tape-top"></div>
+        <div class="photo-tape tape-bottom"></div>
+      </div>
+
+      <h1 class="cover-title handwritten" id="coverTitle"></h1>
+      <p class="cover-subtitle handwritten-light" id="coverSubtitle"></p>
+      <p class="cover-note handwritten" id="coverNote"></p>
+
+      <div class="cover-countdown" id="coverCountdown" aria-live="polite">
+        <div class="countdown-item">
+          <span class="countdown-value handwritten" id="cdDays">0</span>
+          <span class="countdown-label handwritten-light">Din</span>
+        </div>
+        <div class="countdown-item">
+          <span class="countdown-value handwritten" id="cdHours">0</span>
+          <span class="countdown-label handwritten-light">Ghante</span>
+        </div>
+        <div class="countdown-item">
+          <span class="countdown-value handwritten" id="cdMinutes">0</span>
+          <span class="countdown-label handwritten-light">Minute</span>
+        </div>
+        <div class="countdown-item">
+          <span class="countdown-value handwritten" id="cdSeconds">0</span>
+          <span class="countdown-label handwritten-light">Second</span>
+        </div>
+      </div>
+
+      <button class="btn-turn-page" id="turnPageBtn" aria-label="Turn page to start">
+        <span class="turn-text handwritten">Page Pulta Do →</span>
+        <svg class="turn-arrow" viewBox="0 0 24 24" width="24" height="24"><path fill="currentColor" d="M9 18l6-6-6-6"/></svg>
+      </button>
+    </div>
+  </section>
+
+  <!-- Page 2: Puzzle -->
+  <section class="page puzzle-page" id="puzzlePage" data-page="2" hidden>
+    <div class="page-shadow"></div>
+    <div class="page-content">
+      <div class="page-number handwritten">Page 2</div>
+      <h2 class="page-title handwritten" id="puzzleTitle"></h2>
+      <p class="page-subtitle handwritten-light" id="puzzleSubtitle"></p>
+
+      <div class="puzzle-container" id="puzzleContainer" role="application" aria-label="Wedding photo puzzle">
+        <canvas id="puzzleCanvas" aria-hidden="true"></canvas>
+        <div class="puzzle-pieces" id="puzzlePieces" role="list" aria-label="Puzzle pieces"></div>
+        <div class="puzzle-board" id="puzzleBoard" role="region" aria-label="Puzzle board" aria-dropeffect="move"></div>
+      </div>
+
+      <div class="puzzle-progress">
+        <div class="progress-fill" id="puzzleProgressFill" style="width: 0%"></div>
+        <span class="progress-text handwritten" id="puzzleProgressText">0 / 20 pieces</span>
+      </div>
+
+      <div class="puzzle-hint handwritten-light" id="puzzleHint">Drag pieces to the board. Double-tap to rotate.</div>
+
+      <div class="secret-message" id="secretMessage" hidden>
+        <div class="message-paper">
+          <p class="message-text handwritten" id="secretMessageText"></p>
+          <button class="btn-continue handwritten" id="continueFromPuzzle">Aage Badho →</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Page 3: Scratch Cards -->
+  <section class="page scratch-page" id="scratchPage" data-page="3" hidden>
+    <div class="page-shadow"></div>
+    <div class="page-content">
+      <div class="page-number handwritten">Page 3</div>
+      <h2 class="page-title handwritten">Teen Chitthiyan — Scratch Karo</h2>
+      <p class="page-subtitle handwritten-light">Teen baar dil ne kuch kaha tha... ab padho</p>
+
+      <div class="scratch-grid" id="scratchGrid" role="list">
+        <!-- Scratch cards rendered by JS -->
+      </div>
+
+      <p class="scratch-hint handwritten-light">Ungli se ghisaao... jaise lottery ticket 🎫</p>
+    </div>
+  </section>
+
+  <!-- Page 4: Constellation -->
+  <section class="page constellation-page" id="constellationPage" data-page="4" hidden>
+    <div class="page-shadow"></div>
+    <div class="page-content">
+      <div class="page-number handwritten">Page 4</div>
+      <h2 class="page-title handwritten">Hamare Taare — Constellation</h2>
+      <p class="page-subtitle handwritten-light">Har taara ek yaad hai. Jodo... dil bana do.</p>
+
+      <div class="constellation-container" id="constellationContainer">
+        <canvas id="constellationCanvas" aria-label="Memory constellation - click stars to connect"></canvas>
+        <div class="constellation-legend" id="constellationLegend"></div>
+      </div>
+
+      <div class="constellation-progress">
+        <span class="progress-text handwritten" id="constellationProgress">0 / 8 stars connected</span>
+      </div>
+
+      <div class="heart-reveal" id="heartReveal" hidden>
+        <div class="beating-heart" aria-hidden="true">❤️</div>
+        <p class="heart-message handwritten">Humare taaron se bana — Hamara Dil ❤️</p>
+        <button class="btn-continue handwritten" id="continueFromConstellation">Agla Page →</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Page 5: Polaroid Drawer -->
+  <section class="page polaroid-page" id="polaroidPage" data-page="5" hidden>
+    <div class="page-shadow"></div>
+    <div class="page-content">
+      <div class="page-number handwritten">Page 5</div>
+      <h2 class="page-title handwritten">Polaroid Drawer — Khol Ke Dekho</h2>
+      <p class="page-subtitle handwritten-light">18 photos, 18 yaadein, haath se likhe captions</p>
+
+      <div class="drawer-handle" id="drawerHandle" aria-label="Open polaroid drawer" role="button" tabindex="0">
+        <span class="handle-grip"></span>
+        <span class="handle-label handwritten">Khol Do ←</span>
+      </div>
+
+      <div class="drawer" id="polaroidDrawer">
+        <div class="drawer-inner">
+          <div class="polaroid-stack" id="polaroidStack" role="list">
+            <!-- Polaroids rendered by JS -->
+          </div>
+        </div>
+      </div>
+
+      <div class="polaroid-viewer" id="polaroidViewer" hidden role="dialog" aria-modal="true" aria-label="Polaroid view">
+        <button class="viewer-close" id="viewerClose" aria-label="Close">×</button>
+        <div class="viewer-polaroid" id="viewerPolaroid"></div>
+        <button class="viewer-nav viewer-prev" id="viewerPrev" aria-label="Previous">‹</button>
+        <button class="viewer-nav viewer-next" id="viewerNext" aria-label="Next">›</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Page 6: Gift Boxes -->
+  <section class="page gift-page" id="giftPage" data-page="6" hidden>
+    <div class="page-shadow"></div>
+    <div class="page-content">
+      <div class="page-number handwritten">Page 6</div>
+      <h2 class="page-title handwritten">Teen Tohfe — Unwrap Karo</h2>
+      <p class="page-subtitle handwritten-light">Har box mein ek milestone chhupa hai</p>
+
+      <div class="gift-shelf" id="giftShelf" role="list">
+        <!-- Gift boxes rendered by JS -->
+      </div>
+    </div>
+  </section>
+
+  <!-- Page 7: Typewriter Letters -->
+  <section class="page letters-page" id="lettersPage" data-page="7" hidden>
+    <div class="page-shadow"></div>
+    <div class="page-content">
+      <div class="page-number handwritten">Page 7</div>
+      <h2 class="page-title handwritten">Dil Se Likhe Khat</h2>
+      <p class="page-subtitle handwritten-light">Typewriter se... character by character</p>
+
+      <div class="letters-container" id="lettersContainer">
+        <!-- Letters rendered by JS -->
+      </div>
+    </div>
+  </section>
+
+  <!-- Page 8: Wishes Wall -->
+  <section class="page wishes-page" id="wishesPage" data-page="8" hidden>
+    <div class="page-shadow"></div>
+    <div class="page-content">
+      <div class="page-number handwritten">Page 8</div>
+      <h2 class="page-title handwritten">Shubhkamnayein Wall</h2>
+      <p class="page-subtitle handwritten-light">Apno ke pyaar bhare sandesh</p>
+
+      <div class="wishes-wall" id="wishesWall" role="list">
+        <!-- Wishes rendered by JS -->
+      </div>
+
+      <form class="wish-form" id="wishForm" aria-label="Add your wish">
+        <div class="form-group">
+          <label for="wishName" class="handwritten">Aapka Naam</label>
+          <input type="text" id="wishName" name="name" required placeholder="Aapka naam" maxlength="50">
+        </div>
+        <div class="form-group">
+          <label for="wishMessage" class="handwritten">Aapka Sandesh</label>
+          <textarea id="wishMessage" name="message" required placeholder="Apni shubhkamnayein likhiye..." maxlength="500" rows="3"></textarea>
+        </div>
+        <button type="submit" class="btn-submit handwritten">Sandesh Chipkao 📌</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- Page 9: Final -->
+  <section class="page final-page" id="finalPage" data-page="9" hidden>
+    <div class="page-shadow"></div>
+    <div class="page-content final-content">
+      <div class="page-number handwritten">Last Page</div>
+      
+      <div class="final-photo-frame">
+        <img id="finalPhoto" src="" alt="Recent photo" loading="lazy">
+        <div class="photo-corners">
+          <span class="corner tl"></span>
+          <span class="corner tr"></span>
+          <span class="corner bl"></span>
+          <span class="corner br"></span>
+        </div>
+      </div>
+
+      <h2 class="final-title handwritten" id="finalTitle"></h2>
+      <p class="final-message handwritten" id="finalMessage"></p>
+      <p class="final-signature handwritten" id="finalSignature"></p>
+
+      <div class="final-countdown" id="finalCountdown" aria-live="polite">
+        <p class="handwritten-light">Agli Anniversary Mein:</p>
+        <div class="countdown-row">
+          <div class="countdown-item">
+            <span class="countdown-value handwritten" id="fcdDays">0</span>
+            <span class="countdown-label handwritten-light">Din</span>
+          </div>
+          <div class="countdown-item">
+            <span class="countdown-value handwritten" id="fcdHours">0</span>
+            <span class="countdown-label handwritten-light">Ghante</span>
+          </div>
+          <div class="countdown-item">
+            <span class="countdown-value handwritten" id="fcdMinutes">0</span>
+            <span class="countdown-label handwritten-light">Minute</span>
+          </div>
+          <div class="countdown-item">
+            <span class="countdown-value handwritten" id="fcdSeconds">0</span>
+            <span class="countdown-label handwritten-light">Second</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="inside-jokes" id="insideJokes">
+        <h3 class="handwritten">Hamare Inside Jokes 😄</h3>
+        <ul class="jokes-list" id="jokesList"></ul>
+      </div>
+
+      <button class="btn-restart handwritten" id="restartBtn">Phir Se Shuru Karo 🔁</button>
+    </div>
+  </section>
+
+  <!-- Navigation Dots -->
+  <nav class="page-nav" id="pageNav" aria-label="Page navigation" hidden>
+    <button class="nav-dot active" data-page="1" aria-label="Page 1: Cover"></button>
+    <button class="nav-dot" data-page="2" aria-label="Page 2: Puzzle"></button>
+    <button class="nav-dot" data-page="3" aria-label="Page 3: Scratch"></button>
+    <button class="nav-dot" data-page="4" aria-label="Page 4: Constellation"></button>
+    <button class="nav-dot" data-page="5" aria-label="Page 5: Polaroids"></button>
+    <button class="nav-dot" data-page="6" aria-label="Page 6: Gifts"></button>
+    <button class="nav-dot" data-page="7" aria-label="Page 7: Letters"></button>
+    <button class="nav-dot" data-page="8" aria-label="Page 8: Wishes"></button>
+    <button class="nav-dot" data-page="9" aria-label="Page 9: Final"></button>
+  </nav>
+
+  <!-- Toast -->
+  <div class="toast-container" id="toastContainer" aria-live="polite"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
